@@ -1,5 +1,7 @@
 # Java Software Testing & Validation
 
+[![Java tests](https://github.com/jhatz222/software-testing-junit/actions/workflows/tests.yml/badge.svg)](https://github.com/jhatz222/software-testing-junit/actions/workflows/tests.yml)
+
 A portfolio edition of James (JJ) Hatzibiros's 2024 software testing coursework, organized and reviewed in December 2026 with AI-assisted cleanup. Implements three small in-memory services and tests their requirements using Java and JUnit 5.
 
 ## What the project demonstrates
@@ -20,7 +22,7 @@ Requires JDK 17+ and Maven 3.8+.
 mvn test
 ```
 
-The Maven build and GitHub Actions workflow run the JUnit suite. The six implementation classes compiled locally with Java 21 targeting Java 17 syntax/bytecode, and an independent service smoke check passed. The full JUnit suite has not yet been run locally because Maven and the JUnit dependencies are unavailable in the review environment. Check the repository's Actions tab for actual workflow results.
+The Maven build and GitHub Actions workflow run the JUnit suite. **Verified:** GitHub Actions ran the complete Maven/JUnit suite with JDK 17: 38 tests passed, no failures, errors or skips ([CI run](https://github.com/jhatz222/software-testing-junit/actions/runs/52941698182)). The implementation also compiled locally and passed independent service smoke checks.
 
 ## Project structure
 
