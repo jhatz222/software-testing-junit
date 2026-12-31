@@ -20,7 +20,7 @@ Requires JDK 17+ and Maven 3.8+.
 mvn test
 ```
 
-The Maven build and GitHub Actions workflow run the JUnit suite. Results are available under the repository's Actions tab when the workflow has executed.
+The Maven build and GitHub Actions workflow run the JUnit suite. The six implementation classes compiled locally with Java 21 targeting Java 17 syntax/bytecode, and an independent service smoke check passed. The full JUnit suite has not yet been run locally because Maven and the JUnit dependencies are unavailable in the review environment. Check the repository's Actions tab for actual workflow results.
 
 ## Project structure
 
