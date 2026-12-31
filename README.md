@@ -2,7 +2,7 @@
 
 [![Java tests](https://github.com/jhatz222/software-testing-junit/actions/workflows/tests.yml/badge.svg)](https://github.com/jhatz222/software-testing-junit/actions/workflows/tests.yml)
 
-A portfolio edition of James (JJ) Hatzibiros's 2024 software testing coursework, organized and reviewed in December 2026 with AI-assisted cleanup. Implements three small in-memory services and tests their requirements using Java and JUnit 5.
+A Java and JUnit 5 project originally developed for software testing coursework in 2024. It implements three in-memory services and tests their functional requirements and input validation. The portfolio version adds a standard Maven build, regression coverage, and continuous integration.
 
 ## What the project demonstrates
 
@@ -45,8 +45,8 @@ public void testAddDuplicateTask() {
 
 The first task is added. The assertion verifies that a second task with the same identifier is rejected.
 
-## Portfolio review notes
+## Recent improvements
 
-The original classes and tests are the basis of this project. The December 2026 review reorganized them into a standard Maven project, added continuous test automation, strengthened some validation checks, and added a separate regression test class. For example, the task and contact services now validate the entire proposed update before replacing a record, rather than leaving partially updated records when a later field is invalid. The appointment date is defensively copied to preserve its validated state.
+The December 2026 portfolio update builds on the original classes and tests, reorganizes the project into a standard Maven structure, adds continuous test automation, strengthens validation, and adds a separate regression test class. For example, the task and contact services now validate the entire proposed update before replacing a record, rather than leaving partially updated records when a later field is invalid. The appointment date is defensively copied to preserve its validated state.
 
-This is a learning project, not production software: the services store data in memory and do not use a database, network, or external APIs. The test suite is not an exhaustive coverage or regulatory validation claim. Original coursework is retained separately.
+This is a learning project, not production software: the services store data in memory and do not use a database, network, or external APIs. The test suite is not an exhaustive coverage or regulatory validation claim. The original coursework is retained separately. AI-assisted development tools were used during the portfolio revision.
