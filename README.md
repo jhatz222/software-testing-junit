@@ -49,4 +49,4 @@ The first task is added. The assertion verifies that a second task with the same
 
 The December 2026 portfolio update builds on the original classes and tests, reorganizes the project into a standard Maven structure, adds continuous test automation, strengthens validation, and adds a separate regression test class. For example, the task and contact services now validate the entire proposed update before replacing a record, rather than leaving partially updated records when a later field is invalid. The appointment date is defensively copied to preserve its validated state.
 
-This is a learning project, not production software: the services store data in memory and do not use a database, network, or external APIs. The test suite is not an exhaustive coverage or regulatory validation claim. The original coursework is retained separately. AI-assisted development tools were used during the portfolio revision.
+This is a learning project, not production software: the services store data in memory and do not use a database, network, or external APIs. The test suite is not an exhaustive coverage or regulatory validation claim.
